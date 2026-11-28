@@ -191,4 +191,5 @@ K Ajay
 This project is available under the MIT License.
 
 ## Star
-If you liked it,hit with a star and like it.
+
+If you find this project useful, please give it a star on GitHub!
