@@ -189,3 +189,6 @@ K Ajay
 ## License
 
 This project is available under the MIT License.
+
+## Star
+If you liked it,hit with a star and like it.
