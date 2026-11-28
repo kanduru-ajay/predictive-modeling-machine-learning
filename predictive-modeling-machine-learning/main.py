@@ -1,7 +1,7 @@
 # ==================================================
 # PREDICTIVE MODELING USING MACHINE LEARNING
 # Project: Student Performance Prediction
-# Author: Your Name
+# Author: K Ajay
 # ==================================================
 
 import os
